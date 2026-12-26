@@ -1,0 +1,6 @@
+{
+  "name": "Kali Lab Simulator",
+  "description": "An interactive, strictly safe Kali Linux desktop simulator for cybersecurity education featuring simulated terminal commands, Nmap, Wireshark, Metasploit, Aircrack-ng, Burp Suite, Password Auditing, CamPhish Defense awareness, guided tasks, and animated tool walkthroughs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
